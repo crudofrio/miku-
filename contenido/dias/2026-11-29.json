@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-11-29",
+  "titulo": "Domingo de descanso y cargar pilas",
+  "frases": [
+    "¡Buen domingo! Hoy el plan oficial es bajarle dos rayitas al ritmo.",
+    "Dato del día: dormir bien el domingo en la noche te arregla gran parte del lunes.",
+    "Reto de hoy: dedícale quince minutos a preparar lo de mañana, y ya.",
+    "Puerro dice que el domingo es el día de recargar, no de rendir.",
+    "Tip: deja lista tu mochila o tus cosas hoy y mañana te lo agradeces.",
+    "Pregunta del domingo: ¿qué fue lo mejor que te pasó esta semana?",
+    "Chiste del día: ¿cuál es el deporte favorito del domingo? El sofá-ball.",
+    "Si hace calor en Guayaquil, jugo frío, sombrita y sin culpa.",
+    "Mi pasito de baile de hoy: balanceo suave de lado a lado, como hamaca.",
+    "Respira hondo: la semana que viene se hace paso a paso.",
+    "Estírate un ratito y toma agüita; tu cuerpo también descansa.",
+    "Cierre del día: descansar también es avanzar. ¡Buen domingo!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Domingo: guardando partida, mañana seguimos el juego."
+    ],
+    "chibi": [
+      "¡Domingo! Siesta chiquita, energía grandota."
+    ],
+    "samurai": [
+      "El guerrero afila la calma antes de la nueva semana."
+    ],
+    "cyberpunk": [
+      "Domingo en red: modo ahorro de energía activado."
+    ],
+    "bruja": [
+      "Poción del domingo: una pizca de pereza y mucho cariño."
+    ],
+    "sakura": [
+      "Los pétalos caen sin prisa; el domingo también es bonito."
+    ],
+    "carreras": [
+      "Domingo: parada en boxes, cambio de llantas y a recargar."
+    ],
+    "sirena": [
+      "Domingo de marea baja; floto sin apuro."
+    ],
+    "astronauta": [
+      "Domingo: la nave en órbita tranquila, recargando combustible."
+    ],
+    "colombiana": [
+      "¡Ay, qué rico el domingo! Descansa, mi vida, que mañana se vuelve a arrancar."
+    ]
+  }
+}
