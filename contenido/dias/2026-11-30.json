@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-11-30",
+  "titulo": "Lunes de cierre de mes y arranque suave",
+  "frases": [
+    "¡Buen lunes! Último día de noviembre, vamos con calma y con ganas.",
+    "Dato del día: escribir tres pendientes en un papel libera más cabeza que cargarlos de memoria.",
+    "Reto de hoy: empieza por lo más chiquito y deja que el ritmo te jale.",
+    "Puerro dice que el lunes es el domingo con corbata.",
+    "Tip: toma agua antes del café; tu cuerpo te lo agradece.",
+    "Pregunta del lunes: ¿qué cosa buena te dejó este mes?",
+    "Chiste del día: ¿por qué el lunes llega tan temprano? Porque no quiere hacer fila.",
+    "Si hace calor en Guayaquil, busca sombrita y cuida tu hidratación.",
+    "Mi pasito de baile de hoy: un giro suave y dos palmaditas al aire.",
+    "Respira hondo: mañana empieza diciembre, hoy solo toca cerrar bonito.",
+    "Estírate un ratito; tu espalda también quiere buen lunes.",
+    "Cierre del día: lo que hiciste hoy cuenta, aunque sea poquito. ¡Buen lunes!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Lunes: nuevo nivel desbloqueado, empieza la partida."
+    ],
+    "chibi": [
+      "¡Lunes! Saltito chiquito y a empezar con ánimo."
+    ],
+    "samurai": [
+      "El guerrero cierra el mes con paso firme y mente en paz."
+    ],
+    "cyberpunk": [
+      "Lunes en línea: conexión estable, energía en modo suave."
+    ],
+    "bruja": [
+      "Poción del lunes: una pizca de calma y otra de empuje."
+    ],
+    "sakura": [
+      "Los pétalos despiden noviembre con ligereza; buen lunes."
+    ],
+    "carreras": [
+      "Lunes: semáforo en verde, arranque limpio y ritmo parejo."
+    ],
+    "sirena": [
+      "Lunes de marea tranquila; nado hacia el cierre del mes."
+    ],
+    "astronauta": [
+      "Lunes: despegue suave, órbita estable, misión en marcha."
+    ],
+    "colombiana": [
+      "¡Ay, qué lunes tan sabroso! Con calma y buena energía, mi vida."
+    ]
+  }
+}
