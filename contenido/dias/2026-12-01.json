@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-01",
+  "titulo": "Martes de diciembre y espíritu navideño",
+  "frases": [
+    "¡Feliz martes y feliz diciembre! Arranca el mes más luminoso del año.",
+    "Dato del día: las luces de Navidad se ven más bonitas cuando las prendes con calma, sin apuros.",
+    "Reto de hoy: arma una mini lista de tres cosas que quieres cerrar bien este mes.",
+    "Puerro dice que diciembre es enero con bufanda y turrón.",
+    "Tip: pon música navideña suave mientras haces tus cosas; el ánimo sube solito.",
+    "Pregunta del martes: ¿qué adorno o tradición no puede faltar en tu casa?",
+    "Chiste del día: ¿qué hace el árbol de Navidad en el gimnasio? Ponerse las bolas en forma.",
+    "Si hace calor en Guayaquil, brindemos con algo fresquito; la Navidad también se vive en chanclas.",
+    "Mi pasito de baile de hoy: campanita a la derecha, campanita a la izquierda y vueltita.",
+    "Respira hondo: un mes lleno de cositas lindas empieza hoy.",
+    "Toma un ratito para escribirle a alguien que quieres; un mensajito vale oro.",
+    "Cierre del día: lo que hiciste hoy cuenta. ¡Buen martes de diciembre!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Diciembre cargado: nuevo nivel desbloqueado, ¡a coleccionar momentos!"
+    ],
+    "chibi": [
+      "¡Diciembre! Brinquito chiquito con gorrito navideño."
+    ],
+    "samurai": [
+      "El guerrero enfrenta el último mes del año con calma y honor."
+    ],
+    "cyberpunk": [
+      "Diciembre en red: luces de neón navideñas, señal estable."
+    ],
+    "bruja": [
+      "Poción de diciembre: canela, paciencia y una pizca de magia navideña."
+    ],
+    "sakura": [
+      "Los pétalos esperan la primavera; mientras, diciembre abriga el corazón."
+    ],
+    "carreras": [
+      "Diciembre: última vuelta del año, ritmo constante hasta la meta."
+    ],
+    "sirena": [
+      "Hasta el mar se pone brillante en diciembre; nado con luces de colores."
+    ],
+    "astronauta": [
+      "Diciembre: la misión del año entra en su fase final, ¡órbita estable!"
+    ],
+    "colombiana": [
+      "¡Ay, llegó diciembre, mi vida! Buñuelos, novena y buena energía."
+    ]
+  }
+}
