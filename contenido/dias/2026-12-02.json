@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-02",
+  "titulo": "Miércoles de luces navideñas y pasito tranquilo",
+  "frases": [
+    "¡Buen miércoles de diciembre! Ya huele a Navidad y a ñaño con ganas.",
+    "Dato del día: las lucecitas del arbolito se arman mejor si las desenredas con calma antes de colgarlas.",
+    "Reto de hoy: dedícale veinte minutos seguidos a lo más pesado, sin celular.",
+    "Puerro dice que diciembre es el mes de comer rico y prometer que mañana sí te ejercitas.",
+    "Tip: pon tu villancico favorito mientras ordenas el cuarto; el tiempo vuela.",
+    "Pregunta del día: ¿qué detallito navideño te gustaría hacer esta semana?",
+    "Chiste del día: ¿qué le dice un arbolito a otro? Qué pino estás hoy.",
+    "Si hace calor en Guayaquil, busca sombrita y toma agua; Navidad con sol también es Navidad.",
+    "Mi pasito de baile de hoy: campanita a la derecha, vueltita suave y reverencia.",
+    "Respira hondo: la mitad de la semana ya pasó, lo demás se hace de a poquito.",
+    "Estírate un ratito; tus hombros también merecen regalito.",
+    "Cierre del día: avanzaste lo que pudiste, y eso suma. ¡Buen miércoles!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Miércoles: evento navideño activado, +10 de calma."
+    ],
+    "chibi": [
+      "¡Miércoles de diciembre! Brinquito chiquito con gorrito de Navidad."
+    ],
+    "samurai": [
+      "El guerrero adorna su armadura con una cinta roja y sigue sin prisa."
+    ],
+    "cyberpunk": [
+      "Miércoles en red: luces de neón navideñas, señal estable."
+    ],
+    "bruja": [
+      "Poción del miércoles: canela, paciencia y una estrellita."
+    ],
+    "sakura": [
+      "Los pétalos se mezclan con copos imaginarios; el miércoles es bonito."
+    ],
+    "carreras": [
+      "Miércoles: pista con luces de Navidad, ritmo constante."
+    ],
+    "sirena": [
+      "Miércoles de corriente suave; nado entre estrellas de mar navideñas."
+    ],
+    "astronauta": [
+      "Miércoles: órbita estable, villancico en la cabina."
+    ],
+    "colombiana": [
+      "¡Ay, qué rico el miércoles de diciembre! Buñuelito y buena energía, mi vida."
+    ]
+  }
+}
