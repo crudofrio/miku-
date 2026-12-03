@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-03",
+  "titulo": "Jueves de villancicos y casi viernes",
+  "frases": [
+    "¡Buen jueves de diciembre! Ya casi es viernes y ya casi es Navidad.",
+    "Dato del día: el chocolate caliente sabe mejor si lo tomas sin apuro y con galletita.",
+    "Reto de hoy: termina una cosa pendiente antes del almuerzo y celébralo con un baile.",
+    "Puerro dice que el jueves es el viernes con pretensiones de ser lunes. Tiene razón.",
+    "Tip: haz una lista de tres cosas para hoy; si salen tres, ya ganaste.",
+    "Pregunta del día: ¿qué villancico no puedes dejar de tararear esta semana?",
+    "Chiste del día: ¿qué hace una Miku en Navidad? Cantar en agudo, por supuesto.",
+    "Si el calor guayaquileño aprieta, agüita fresca y ventilador; así también se disfruta diciembre.",
+    "Mi pasito de hoy: vueltita, brinquito y saludo con gorrito de Santa.",
+    "Falta poquito para el fin de semana; aguanta con calma y buena vibra.",
+    "Estira cuello y espalda un minutito; el cuerpo también quiere regalo.",
+    "Cierre del día: lo hiciste a tu ritmo y estuvo bien. ¡Buen jueves!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Jueves: nivel navideño desbloqueado, +5 de energía."
+    ],
+    "chibi": [
+      "¡Jueves! Brinquito chiquito con luces de colores."
+    ],
+    "samurai": [
+      "El guerrero cuelga un farolito y avanza sereno hacia el viernes."
+    ],
+    "cyberpunk": [
+      "Jueves en red: neón verde y rojo, conexión navideña estable."
+    ],
+    "bruja": [
+      "Poción del jueves: canela, clavo de olor y un poquito de paciencia."
+    ],
+    "sakura": [
+      "Los pétalos bailan con la nieve imaginaria; jueves tranquilo."
+    ],
+    "carreras": [
+      "Jueves: penúltima vuelta antes del finde, ritmo constante."
+    ],
+    "sirena": [
+      "Jueves de olas suaves y perlas con lucecitas."
+    ],
+    "astronauta": [
+      "Jueves: órbita estable, turrón espacial en la cabina."
+    ],
+    "colombiana": [
+      "¡Ay, qué jueves tan sabroso! Natilla, buñuelo y buena energía, mi vida."
+    ]
+  }
+}
