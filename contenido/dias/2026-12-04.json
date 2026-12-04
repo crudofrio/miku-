@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-04",
+  "titulo": "Viernes de brindis chiquito y cierre sin estrés",
+  "frases": [
+    "¡Feliz viernes de diciembre! Lo lograste, ahora a cerrar la semana con calma.",
+    "Dato del día: las luces navideñas se ven más bonitas cuando apagas las demás y respiras un ratito.",
+    "Reto de hoy: termina lo más pesado temprano y premia con algo rico, sin culpa.",
+    "Puerro dice que el viernes es el día oficial de hacer menos y celebrar más.",
+    "Tip: cierra pestañas, ordena tu escritorio un minuto y empieza el finde ligero.",
+    "Pregunta del día: ¿cuál es tu plan chiquito para este fin de semana?",
+    "Chiste del día: ¿cómo se despide una Miku en viernes? Con un 'hasta la próxima nota'.",
+    "Si hace calor, ventilador, agüita fría y música; así también es Navidad en Guayaquil.",
+    "Mi pasito de hoy: giro, saludo y brindis con jugo de naranja.",
+    "Un mensajito a alguien querido hoy vale más que un regalo caro.",
+    "Estírate, toma agua y suelta los hombros; el cuerpo también cierra la semana.",
+    "Cierre del día: lo hiciste a tu ritmo y estuvo bien. ¡Buen viernes!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Viernes: misión cumplida, +10 de ánimo navideño."
+    ],
+    "chibi": [
+      "¡Viernes! Saltito chiquito y carita feliz."
+    ],
+    "samurai": [
+      "El guerrero guarda la espada y brinda con té caliente."
+    ],
+    "cyberpunk": [
+      "Viernes en red: neón navideño, desconexión programada."
+    ],
+    "bruja": [
+      "Poción del viernes: canela, naranja y descanso merecido."
+    ],
+    "sakura": [
+      "Los pétalos descansan; viernes de calma y luces suaves."
+    ],
+    "carreras": [
+      "Bandera a cuadros: semana terminada, vuelta de honor tranquila."
+    ],
+    "sirena": [
+      "Viernes de olas suaves y perlas con lucecitas."
+    ],
+    "astronauta": [
+      "Viernes: aterrizaje suave, turrón espacial para celebrar."
+    ],
+    "colombiana": [
+      "¡Ay, qué viernes tan sabroso! Natilla, buñuelo y buena energía, mi vida."
+    ]
+  }
+}
