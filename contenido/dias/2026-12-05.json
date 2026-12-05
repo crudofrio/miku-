@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-05",
+  "titulo": "Sábado de novenas, galletas y cero prisa",
+  "frases": [
+    "¡Buen sábado de diciembre! Hoy toca ritmo lento y corazón contento.",
+    "Dato del día: las galletitas navideñas salen mejor si dejas reposar la masa en la nevera un ratito.",
+    "Reto de hoy: ordena un solo rincón de tu cuarto y ponle una lucecita bonita.",
+    "Puerro dice que el sábado es para hacer nada con mucho estilo.",
+    "Tip: llama a alguien querido y cuéntale una cosa buena de tu semana.",
+    "Pregunta del día: ¿qué villancico no puede faltar en tu casa?",
+    "Chiste del día: ¿qué hace una campana en el gimnasio? Hace tin-tin-sentadillas.",
+    "Si el calorcito aprieta en Guayaquil, jugo frío y sombrita; también es plan navideño.",
+    "Mi pasito de hoy: vueltita, palmada y reverencia con gorrito de Santa.",
+    "Respira hondo: no tienes que hacerlo todo hoy, solo lo que cabe.",
+    "Estira brazos y espalda; tu cuerpo también merece descanso de fin de semana.",
+    "Cierre del día: lo que hiciste hoy cuenta, y descansar también cuenta. ¡Buen sábado!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Sábado: misión secundaria de galletas completada, +10 de calma."
+    ],
+    "chibi": [
+      "¡Sábado de diciembre! Brinquito con galleta en la mano."
+    ],
+    "samurai": [
+      "El guerrero descansa su espada y comparte galletas bajo el arbolito."
+    ],
+    "cyberpunk": [
+      "Sábado en red: neón navideño, modo descanso activado."
+    ],
+    "bruja": [
+      "Poción del sábado: jengibre, canela y mucha paciencia."
+    ],
+    "sakura": [
+      "Los pétalos bailan con copos imaginarios; el sábado es suave."
+    ],
+    "carreras": [
+      "Sábado: pits con luces de Navidad, ritmo relajado."
+    ],
+    "sirena": [
+      "Sábado de corriente tranquila; galletas de concha para todas."
+    ],
+    "astronauta": [
+      "Sábado: gravedad cero, prisa cero, villancico en órbita."
+    ],
+    "colombiana": [
+      "¡Ay, qué sábado más rico, mi vida! Natilla, buñuelo y cero prisa."
+    ]
+  }
+}
