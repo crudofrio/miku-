@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-06",
+  "titulo": "Domingo de villancicos y sobremesa larga",
+  "frases": [
+    "¡Buen domingo de diciembre! Hoy se vale ir lento y con musiquita.",
+    "Dato del día: los villancicos suenan mejor cuando se cantan medio desafinados y en familia.",
+    "Reto de hoy: pon una canción navideña y baila una sola vez, aunque sea en pijama.",
+    "Puerro dice que el domingo es para sobremesa larga y cero pendientes.",
+    "Tip: escribe a alguien que quieres y dile gracias por algo chiquito.",
+    "Pregunta del día: ¿cuál es tu comida navideña favorita?",
+    "Chiste del día: ¿qué le dijo un árbol de Navidad al otro? Ni una aguja de preocupación.",
+    "Si hace calor en Guayaquil, ventilador, jugo frío y luces prendidas; así también es Navidad.",
+    "Mi pasito de hoy: giro suave, palmadita y reverencia con luces de colores.",
+    "Respira hondo: lo que no hiciste esta semana puede esperar al lunes.",
+    "Estira cuello y hombros; hoy tu cuerpo pide domingo de verdad.",
+    "Cierre del día: descansaste, cuidaste tu ánimo y eso ya es ganar. ¡Buen domingo!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Domingo: nivel de calma desbloqueado, villancico en 8 bits."
+    ],
+    "chibi": [
+      "¡Domingo! Brinquito con gorrito navideño y sonrisa grande."
+    ],
+    "samurai": [
+      "El guerrero baja la espada y canta villancicos bajo el arbolito."
+    ],
+    "cyberpunk": [
+      "Domingo en la red: neón rojo y verde, modo descanso on."
+    ],
+    "bruja": [
+      "Poción dominguera: canela, clavo y una pizca de paciencia."
+    ],
+    "sakura": [
+      "Los pétalos giran con copos imaginarios; domingo suave."
+    ],
+    "carreras": [
+      "Domingo: pits con guirnaldas, ritmo de paseo."
+    ],
+    "sirena": [
+      "Domingo de corriente mansa; villancico burbujeante."
+    ],
+    "astronauta": [
+      "Domingo: gravedad cero, prisa cero, villancico en órbita."
+    ],
+    "colombiana": [
+      "¡Ay, qué domingo más sabroso, mi vida! Natilla, buñuelo y sobremesa."
+    ]
+  }
+}
