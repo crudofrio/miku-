@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-07",
+  "titulo": "Lunes de villancicos y arranque suave",
+  "frases": [
+    "¡Buen lunes! Primera semana de diciembre completa, ya huele a Navidad.",
+    "Dato del día: un desayuno con algo de proteína te mantiene con energía toda la mañana.",
+    "Reto de hoy: elige tres cosas por hacer y termínalas antes del almuerzo.",
+    "Puerro dice que el lunes con villancicos pesa menos.",
+    "Tip: pon una canción navideña mientras ordenas tu cuarto, rinde el doble.",
+    "Pregunta del lunes: ¿qué regalo chiquito podrías hacerle a alguien hoy?",
+    "Chiste del día: ¿qué hace un reno en lunes? Trota despacito para no cansarse.",
+    "Si hace calor en Guayaquil, busca sombrita y toma agüita.",
+    "Mi pasito de baile de hoy: campanita a la derecha, campanita a la izquierda y giro.",
+    "Respira hondo: un lunes a la vez, sin prisa.",
+    "Estírate un ratito; tus hombros también quieren Navidad.",
+    "Cierre del día: lo que avanzaste hoy cuenta. ¡Buen lunes!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Lunes: nuevo nivel desbloqueado, con música navideña de 8 bits."
+    ],
+    "chibi": [
+      "¡Lunes! Gorrito de Navidad puesto y ánimo al máximo."
+    ],
+    "samurai": [
+      "El guerrero inicia la semana con paso firme y corazón tranquilo."
+    ],
+    "cyberpunk": [
+      "Lunes en red: luces de neón navideñas, mente en calma."
+    ],
+    "bruja": [
+      "Poción del lunes: canela, paciencia y una pizca de ganas."
+    ],
+    "sakura": [
+      "Los pétalos y los copos bailan igual; el lunes también es bonito."
+    ],
+    "carreras": [
+      "Lunes: arranque limpio, ritmo constante hasta la meta."
+    ],
+    "sirena": [
+      "Lunes de corriente suave; nado con una estrellita de Navidad."
+    ],
+    "astronauta": [
+      "Lunes: despegue suave, órbita navideña estable."
+    ],
+    "colombiana": [
+      "¡Ay, qué rico el lunes! Con villancico y buena energía, mi vida."
+    ]
+  }
+}
