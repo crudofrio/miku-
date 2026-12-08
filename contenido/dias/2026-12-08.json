@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-08",
+  "titulo": "Martes de chocolate caliente y metas de diciembre",
+  "frases": [
+    "¡Buen martes de diciembre! La cuenta regresiva a Navidad ya va tomando ritmo.",
+    "Dato del día: faltan 17 días para Navidad, así que todavía hay tiempo de sobra para los regalitos.",
+    "Reto de hoy: escribe una tarjetita o un mensajito bonito para alguien que aprecias.",
+    "Puerro dice que el martes de diciembre es para planear la cena navideña y comerse las galletas de prueba.",
+    "Tip: haz tu lista de regalos con precios; así diciembre no te agarra desprevenido.",
+    "Pregunta del día: ¿eres de los que arma el arbolito temprano o lo deja para la última semana?",
+    "Chiste del día: ¿qué le dice una lucecita navideña a otra? Te veo muy brillante hoy.",
+    "Si el calor de Guayaquil no perdona, cambia el chocolate caliente por uno frío y sigue la fiesta.",
+    "Mi pasito de baile de hoy: campanita, vueltita y pose de estrella en la punta del arbolito.",
+    "Respira hondo: diciembre va rápido, pero tú puedes ir a tu ritmo.",
+    "Toma agüita y estira los dedos; escribir tarjetitas también cansa.",
+    "Cierre del día: cada detallito de hoy suma a una Navidad bonita. ¡Buen martes!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Martes: misión navideña en progreso, +8 de alegría."
+    ],
+    "chibi": [
+      "¡Martes! Brinquito con taza de chocolate y bigotito dulce."
+    ],
+    "samurai": [
+      "El guerrero escribe su carta de año nuevo con tinta y paciencia."
+    ],
+    "cyberpunk": [
+      "Martes en red: luces navideñas en modo ahorro, conexión estable."
+    ],
+    "bruja": [
+      "Poción del martes: chocolate, canela y un deseo de Navidad."
+    ],
+    "sakura": [
+      "Entre pétalos y guirnaldas, el martes florece despacito."
+    ],
+    "carreras": [
+      "Martes: curva larga hacia Navidad, sin frenar de golpe."
+    ],
+    "sirena": [
+      "Martes bajo el mar; corales decorados como arbolitos."
+    ],
+    "astronauta": [
+      "Martes: cuenta regresiva navideña desde la estación espacial."
+    ],
+    "colombiana": [
+      "¡Ay, martes de diciembre, mi vida! Chocolate, almojábana y buena energía."
+    ]
+  }
+}
