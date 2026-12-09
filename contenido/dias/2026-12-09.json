@@ -1,0 +1,57 @@
+{
+  "fecha": "2026-12-09",
+  "titulo": "Miércoles del arbolito y los regalitos",
+  "frases": [
+    "¡Buen miércoles de diciembre! Hoy el arbolito amaneció con más lucecitas y yo con ganas de cantar.",
+    "Estrené fondo: un arbolito navideño a la derecha, regalitos con moño y una estrella grande en el cielo. Ponlo y me cuentas si te dan ganas de cantar.",
+    "Dato del día: faltan 16 días para Navidad, así que todavía cabe un regalito hecho a mano.",
+    "Reto de hoy: piensa en una persona y en un detalle chiquito para ella, aunque sea un mensajito.",
+    "Puerro dice que el miércoles parte la semana en dos y pide un bocadito dulce.",
+    "Tip: si vas a armar el arbolito, empieza por las luces y deja los adornos para el final; así no se enreda todo.",
+    "Pregunta del día: ¿tu arbolito ya está armado o sigue guardado esperando su momento?",
+    "Chiste del día: ¿por qué el regalo llegó tarde a la fiesta? Porque estaba tan bien envuelto que no encontraba la salida.",
+    "Si el calor de Guayaquil no da tregua, luces prendidas, jugo frío y chanclas: la Navidad tropical también cuenta.",
+    "Mi pasito de baile de hoy: vuelta alrededor del arbolito, palmada y pose de estrella.",
+    "Respira hondo: la mitad de diciembre no es una carrera. Vas bien.",
+    "Cierre del día: cada lucecita que prendiste hoy cuenta. ¡Buen miércoles!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Miércoles: el arbolito de 8 bits ya tiene su estrella. +16 de espíritu navideño."
+    ],
+    "chibi": [
+      "¡Miércoles! Me escondí detrás de un regalito más grande que yo. ¡Sorpresa!"
+    ],
+    "samurai": [
+      "El guerrero coloca la estrella en la punta del arbolito, con calma y precisión."
+    ],
+    "cyberpunk": [
+      "Miércoles en red: el arbolito tiene luces de neón turquesa y la señal va estable."
+    ],
+    "bruja": [
+      "Poción del miércoles: canela, un moño dorado y un deseo bajito para Navidad."
+    ],
+    "sakura": [
+      "Entre pétalos y esferas de colores, el miércoles brilla despacito."
+    ],
+    "carreras": [
+      "Miércoles: recta larga hacia Navidad, sin pisar el acelerador de más."
+    ],
+    "sirena": [
+      "Bajo el mar armé un arbolito de coral con lucecitas. Los peces ya vinieron a verlo."
+    ],
+    "astronauta": [
+      "Miércoles: desde la estación se ve una estrella enorme, como la del arbolito."
+    ],
+    "colombiana": [
+      "¡Ay, miércoles de arbolito, mi vida! Regalitos, natilla y buena energía."
+    ]
+  },
+  "fondos": [
+    {
+      "id": "miercoles-arbolito-navideno",
+      "nombre": "Arbolito navideño bajo las estrellas",
+      "archivo": "dias/2026-12-09/miercoles-arbolito-navideno.png"
+    }
+  ]
+}
