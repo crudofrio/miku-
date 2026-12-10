@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-12-10",
+  "titulo": "Jueves de villancicos y galletitas",
+  "frases": [
+    "¡Buen jueves! Hoy me levanté con un villancico pegado en la cabeza y no pienso soltarlo.",
+    "Dato del día: faltan 15 días para Navidad. ¡Ya casi, ya casi!",
+    "Reto de hoy: tararea un villancico mientras haces algo aburrido. Verás que el tiempo pasa más rápido.",
+    "Puerro dice que el jueves es casi viernes y que merece una galletita por el esfuerzo.",
+    "Tip: si vas a hornear galletas, saca la mantequilla con tiempo; la masa sale mucho más fácil.",
+    "Pregunta del día: ¿cuál es tu villancico favorito, el clásico o el que suena en la tienda?",
+    "Chiste del día: ¿qué hace una galleta navideña en el gimnasio? Levantar pesas de azúcar.",
+    "Con el calor de Guayaquil, galletas y un vaso de leche bien frío también son Navidad.",
+    "Mi pasito de baile de hoy: dos pasos a la izquierda, giro y campanita imaginaria.",
+    "Si hoy te pesó el día, tómate cinco minutos con música bonita. Yo te acompaño.",
+    "Cierre del día: un jueves más hecho. Descansa y mañana seguimos con ganas."
+  ],
+  "por_variante": {
+    "pixel": [
+      "Jueves: villancico en 8 bits, tres notas y mucho cariño."
+    ],
+    "chibi": [
+      "¡Jueves! Me comí media galletita y dije que fue Puerro."
+    ],
+    "samurai": [
+      "El guerrero entona un villancico sereno antes del entrenamiento."
+    ],
+    "cyberpunk": [
+      "Jueves en red: el villancico suena en loop y nadie se queja."
+    ],
+    "bruja": [
+      "Poción del jueves: leche tibia, canela y una galletita encantada."
+    ],
+    "sakura": [
+      "Entre pétalos y campanitas, el jueves suena suave."
+    ],
+    "carreras": [
+      "Jueves: vuelta de calentamiento con villancicos a todo volumen."
+    ],
+    "sirena": [
+      "Bajo el mar las burbujas cantan villancicos. Desafinan, pero con amor."
+    ],
+    "astronauta": [
+      "Jueves: desde la estación, el villancico llega con eco espacial."
+    ],
+    "colombiana": [
+      "¡Jueves de villancicos, mi vida! Buñuelito en mano y a cantar."
+    ]
+  }
+}
