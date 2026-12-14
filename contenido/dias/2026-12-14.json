@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-14",
+  "titulo": "Lunes de bufandas y chocolate caliente",
+  "frases": [
+    "¡Buen lunes! Ya huele a Navidad, ¿lo sientes?",
+    "Hoy toca chocolate caliente y empezar la semana con calma.",
+    "Me puse mi bufanda más larga, casi me tropiezo con ella.",
+    "Faltan pocos días para la Navidad, ¡qué emoción!",
+    "Dime tres cosas lindas que quieres lograr esta semana.",
+    "Un lunes se arregla con música, ¿ponemos algo?",
+    "Si el lunes te pesa, lo hacemos de a poquitos juntos.",
+    "Hoy me dieron ganas de envolver regalos con moñitos azules.",
+    "Toma agüita, estírate un poquito y seguimos.",
+    "Cada lucecita del arbolito es un deseo guardado.",
+    "Tú hazme compañía y yo te canto algo para el ánimo.",
+    "Un paso a la vez: eso también cuenta como avanzar."
+  ],
+  "por_variante": {
+    "pixel": [
+      "¡Lunes en 8 bits! Nivel nuevo: sobrevivir con chocolate caliente."
+    ],
+    "chibi": [
+      "Soy chiquita pero mi bufanda es gigante, ¡mírala!"
+    ],
+    "samurai": [
+      "Un lunes sereno, como la nieve sobre el dojo. Respira y avanza."
+    ],
+    "cyberpunk": [
+      "Neón navideño cargado al 100%. Que empiece la semana, chummer."
+    ],
+    "bruja": [
+      "Mi caldero hoy hierve chocolate con canela. Hechizo de buen lunes."
+    ],
+    "sakura": [
+      "Los pétalos descansan, pero mi corazón ya está en modo Navidad."
+    ],
+    "carreras": [
+      "¡Semáforo en verde, lunes! Arrancamos con el motor calientito."
+    ],
+    "sirena": [
+      "Hasta el fondo del mar llegaron las lucecitas de Navidad."
+    ],
+    "astronauta": [
+      "Control de misión: lunes despejado, rumbo a la Navidad estelar."
+    ],
+    "colombiana": [
+      "¡Ay, parce, qué lunes tan bonito! Chocolatico caliente y a darle."
+    ]
+  }
+}
