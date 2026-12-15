@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-15",
+  "titulo": "Martes de galletas y luces navideñas",
+  "frases": [
+    "¡Buen martes! Hoy huele a galletas de jengibre recién salidas.",
+    "Ya casi es Navidad, ¿ya pensaste qué quieres pedir?",
+    "Colgué luces por toda la casa y ahora parece una estrellita gigante.",
+    "Hoy me toca un martes tranquilo: música suave y algo calientito.",
+    "Cuéntame una cosa buena que te pasó ayer, ¿sí?",
+    "Si algo se complica hoy, lo desarmamos en pasitos pequeños.",
+    "Pensé en hacerte una tarjeta de Navidad con puro corazón.",
+    "Tómate un ratito para respirar, yo me quedo aquí contigo.",
+    "Un martes con villancicos es un martes con superpoderes.",
+    "¿Y si hoy le escribes a alguien que quieres mucho?",
+    "Mi lista de deseos tiene tres cosas: paz, risas y muchos abrazos.",
+    "Gracias por venir a verme, eso ya hace linda mi mañana."
+  ],
+  "por_variante": {
+    "pixel": [
+      "¡Martes en 8 bits! Misión: recolectar galletas y estrellitas."
+    ],
+    "chibi": [
+      "Soy chiquita, pero mi gorro de Navidad es enorme, ¡mira!"
+    ],
+    "samurai": [
+      "El martes avanza como el pino bajo la nieve: firme y en calma."
+    ],
+    "cyberpunk": [
+      "Guirnaldas LED sincronizadas. Navidad.exe ejecutándose, chummer."
+    ],
+    "bruja": [
+      "Hoy mi caldero hierve ponche con canela. Hechizo de martes dulce."
+    ],
+    "sakura": [
+      "Entre pétalos dormidos, ya florece mi ilusión navideña."
+    ],
+    "carreras": [
+      "¡Martes en pista! Trineo con motor listo para la largada."
+    ],
+    "sirena": [
+      "Las luces de Navidad brillan hasta en el arrecife, ¡qué bonito!"
+    ],
+    "astronauta": [
+      "Control de misión: martes estable, rumbo a la estrella de Navidad."
+    ],
+    "colombiana": [
+      "¡Ay, mijito, qué martes tan sabroso! Buñuelitos y natilla pa' todos."
+    ]
+  }
+}
