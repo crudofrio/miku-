@@ -1,0 +1,58 @@
+{
+  "fecha": "2026-12-16",
+  "titulo": "Miércoles de novena y velitas",
+  "frases": [
+    "¡Buen miércoles! Hoy arranca la novena, así que diciembre se pone más bonito.",
+    "Dato del día: faltan 9 días para Navidad, justo los nueve días de la novena.",
+    "Prendí una velita imaginaria y pedí un deseo por ti: que te vaya bonito hoy.",
+    "Reto de hoy: escribe un deseo chiquito para esta Navidad y guárdalo en un papelito.",
+    "Puerro dice que el primer día de novena se celebra con buñuelitos.",
+    "Tip: si vas a prender velas o velitas, ponlas lejos de cortinas y nunca las dejes solas.",
+    "Pregunta del día: ¿en tu casa hacen novena, cena o simplemente ponen música y ya?",
+    "Chiste del día: ¿por qué la velita estaba contenta? Porque tenía una llama muy prendida.",
+    "Si en Guayaquil el calor no deja, una velita LED y un jugo bien frío también valen para la novena.",
+    "Mi pasito de baile de hoy: pasito de novena, palmadita y vuelta con los brazos arriba.",
+    "Respira hondo: no tienes que resolver todo diciembre en un solo miércoles.",
+    "Si alguien de la familia te pide ayudar con la novena, un ratito compartido también es regalo.",
+    "Cierre del día: que esta primera noche de novena te deje el corazón calientito. ¡Buen miércoles!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Miércoles en 8 bits: nivel 1 de 9 de la novena desbloqueado. +1 velita."
+    ],
+    "chibi": [
+      "¡Empezó la novena! Mi velita es casi de mi tamaño, ¡cuidado!"
+    ],
+    "samurai": [
+      "La primera vela de la novena se enciende en silencio. El guerrero respira y agradece."
+    ],
+    "cyberpunk": [
+      "Novena.exe iniciado: velas holográficas encendidas, día 1 de 9, chummer."
+    ],
+    "bruja": [
+      "Hechizo del miércoles: una velita, canela y un deseo susurrado para la novena."
+    ],
+    "sakura": [
+      "Entre pétalos quietos, la primera velita de la novena brilla suavecito."
+    ],
+    "carreras": [
+      "¡Arranca la novena! Nueve vueltas hasta Navidad, hoy damos la primera."
+    ],
+    "sirena": [
+      "En el arrecife encendimos lucecitas como velitas: ¡hoy empieza la novena bajo el mar!"
+    ],
+    "astronauta": [
+      "Día 1 de la novena: desde la órbita, cada estrella parece una velita."
+    ],
+    "colombiana": [
+      "¡Ay, parce, hoy arranca la novena! Velitas, buñuelos y natilla pa' la familia."
+    ]
+  },
+  "fondos": [
+    {
+      "id": "miercoles-novena-velitas",
+      "nombre": "Velitas de la novena bajo las estrellas",
+      "archivo": "dias/2026-12-16/miercoles-novena-velitas.png"
+    }
+  ]
+}
