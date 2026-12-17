@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-17",
+  "titulo": "Jueves de la segunda velita y la natilla",
+  "frases": [
+    "¡Buen jueves! Hoy es la segunda noche de novena, así que ya vamos dos de nueve.",
+    "Dato del día: faltan 8 días para Navidad. Ocho días, ocho canciones navideñas en la playlist, ¿te animas?",
+    "Reto de hoy: aprende o repasa un pedacito de un villancico y cántalo aunque sea bajito en la ducha.",
+    "Puerro dice que en la segunda noche de novena toca probar la natilla... aunque sea una cucharadita.",
+    "Tip: si preparas natilla, muévela sin parar y a fuego bajito para que no se pegue ni le salgan grumos.",
+    "Pregunta del día: ¿en tu casa cuál es el postre navideño favorito, natilla, buñuelos o algo distinto?",
+    "Chiste del día: ¿qué le dijo un buñuelo a otro? Nos vemos en la próxima fritada.",
+    "En Guayaquil la novena puede ser con ventilador prendido y un vaso de agua de coco, y sigue siendo novena.",
+    "Mi pasito de baile de hoy: dos pasitos a la derecha, dos a la izquierda y giro con los brazos de batidora.",
+    "Si esta semana andas con mil pendientes, haz una sola cosa bien y celébrala como si fuera un regalito.",
+    "Una idea bonita: mándale hoy un mensajito a alguien que no ves hace tiempo, solo para saludar.",
+    "Cierre del día: segunda velita encendida, corazón tranquilo. ¡Que tengas un jueves dulcecito!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Jueves en 8 bits: nivel 2 de 9 de la novena. Recompensa: un tazón de natilla pixelada."
+    ],
+    "chibi": [
+      "¡Segunda noche de novena! Me comí la natilla antes de rezar, ¡shhh!"
+    ],
+    "samurai": [
+      "La segunda vela arde igual de firme que la primera. La constancia también es disciplina."
+    ],
+    "cyberpunk": [
+      "Novena.exe, día 2 de 9: natilla sintética cargada al 100 %, chummer."
+    ],
+    "bruja": [
+      "Poción del jueves: natilla con canela, una velita y un deseo guardado en un frasquito."
+    ],
+    "sakura": [
+      "La segunda velita de la novena ilumina los pétalos como si fueran azúcar."
+    ],
+    "carreras": [
+      "¡Segunda vuelta de la novena! Vamos firmes, faltan siete para la meta de Navidad."
+    ],
+    "sirena": [
+      "Segunda noche de novena bajo el mar: hoy las algas saben a natilla... o eso digo yo."
+    ],
+    "astronauta": [
+      "Día 2 de la novena en órbita: la Vía Láctea parece natilla espolvoreada de canela."
+    ],
+    "colombiana": [
+      "¡Qué más, parce! Segunda noche de novena, con natilla y buñuelitos pa' todos."
+    ]
+  }
+}
