@@ -1,0 +1,51 @@
+{
+  "fecha": "2026-12-19",
+  "titulo": "Sábado de la cuarta velita y el chocolate caliente",
+  "frases": [
+    "¡Buen sábado! Hoy es la cuarta noche de novena, ya vamos casi por la mitad.",
+    "Dato del día: faltan 6 días para Navidad, así que todavía hay tiempo de sobra para los regalitos.",
+    "Sábado sin alarma: desayuna despacio y deja que el día empiece cuando tú quieras.",
+    "Reto de hoy: prepara o pídete un chocolate caliente y tómatelo sin mirar el celular.",
+    "Puerro dice que en la cuarta noche de novena el chocolate caliente sabe mejor si lo compartes.",
+    "Tip: si haces chocolate, calienta la leche a fuego bajito y bate bien para que quede espumoso.",
+    "Pregunta del día: ¿cómo te gusta el chocolate, con queso, con canela o solito y bien espeso?",
+    "Chiste del día: ¿por qué la velita fue al gimnasio? Porque quería estar más prendida que nunca.",
+    "En Guayaquil hace calor hasta en diciembre, así que un chocolate frío con hielo también cuenta como chocolate navideño.",
+    "Mi pasito de baile de hoy: cuatro pasitos en círculo, un sorbo imaginario de chocolate y giro con sonrisa.",
+    "Si tienes pendientes del sábado, haz primero el más facilito y el resto se va soltando.",
+    "Idea bonita: aprovecha el sábado para llamar a alguien de la familia y contarle cómo te fue la semana.",
+    "Cierre del día: cuarta velita encendida y sábado tranquilo. ¡Que tengas un sábado delicioso!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Sábado en 8 bits: nivel 4 de 9 de la novena. Ítem desbloqueado: taza de chocolate pixelada."
+    ],
+    "chibi": [
+      "¡Cuarta noche de novena! Me tomé el chocolate tan rápido que me quedó bigote de espuma."
+    ],
+    "samurai": [
+      "La cuarta vela acompaña a las tres anteriores. El sábado pide quietud y una taza caliente."
+    ],
+    "cyberpunk": [
+      "Novena.exe, día 4 de 9: chocolate caliente recargado en modo sábado, chummer."
+    ],
+    "bruja": [
+      "Poción del sábado: chocolate con canela, cuatro velitas y un hechizo de descanso."
+    ],
+    "sakura": [
+      "La cuarta velita de la novena calienta los pétalos como una taza de chocolate."
+    ],
+    "carreras": [
+      "¡Cuarta vuelta de la novena! Parada en pits para un chocolate y seguimos rumbo a Navidad."
+    ],
+    "sirena": [
+      "Cuarta noche de novena bajo el mar: serví chocolate caliente en tazas de concha."
+    ],
+    "astronauta": [
+      "Día 4 de la novena en órbita: cuatro estrellas brillan como espuma de chocolate."
+    ],
+    "colombiana": [
+      "¡Qué más, parce! Sábado de cuarta noche de novena, con chocolatico y queso pa' untar."
+    ]
+  }
+}
