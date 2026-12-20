@@ -1,0 +1,51 @@
+{
+  "fecha": "2026-12-20",
+  "titulo": "Domingo de la quinta velita y el encebollado",
+  "frases": [
+    "¡Buen domingo! Hoy es la quinta noche de novena: cinco de nueve, ya pasamos la mitad.",
+    "Dato del día: faltan 5 días para Navidad, así que la cuenta regresiva va rapidito.",
+    "Domingo de descanso: dormir un ratito más también es un plan navideño válido.",
+    "Reto de hoy: si puedes, sal a caminar temprano, antes de que el sol de Guayaquil se ponga bravo.",
+    "Puerro dice que un domingo de diciembre pide encebollado con harto limón y chifles.",
+    "Tip: al encebollado échale el limón y el ají al final, al gusto, y acompáñalo con una chicha bien fría.",
+    "Pregunta del día: ¿en tu casa el domingo es de encebollado, de bolón o de lo que haya en la refri?",
+    "Chiste del día: ¿por qué el encebollado nunca se pierde? Porque siempre tiene buena orientación... y mucha cebolla.",
+    "Mi pasito de baile de hoy: cinco pasitos hacia adelante, giro de cuchara y sonrisa de domingo.",
+    "Si tienes ropa que lavar o cosas pendientes, hazlas en la mañana y deja la tarde para descansar.",
+    "Idea bonita: hoy puedes escribirle a alguien que no ves hace tiempo y desearle una linda Navidad.",
+    "No pasa nada si hoy no haces mucho: descansar también es avanzar.",
+    "Cierre del día: quinta velita encendida y domingo con sabor a casa. ¡Que tengas un domingo sabroso!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Domingo en 8 bits: nivel 5 de 9 de la novena. Ítem: tazón de encebollado pixelado."
+    ],
+    "chibi": [
+      "¡Quinta noche de novena! Le eché tanto limón al encebollado que puse cara de chibi agria."
+    ],
+    "samurai": [
+      "La quinta vela marca la mitad del camino. El domingo invita a la calma y a una comida compartida."
+    ],
+    "cyberpunk": [
+      "Novena.exe, día 5 de 9: encebollado recargado y domingo en modo ahorro de energía, chummer."
+    ],
+    "bruja": [
+      "Poción del domingo: encebollado con limón, cinco velitas y un hechizo de descanso."
+    ],
+    "sakura": [
+      "La quinta velita de la novena ilumina el domingo, suave como un pétalo que descansa."
+    ],
+    "carreras": [
+      "¡Quinta vuelta de la novena! Domingo de parada en pits para un encebollado y a seguir rumbo a Navidad."
+    ],
+    "sirena": [
+      "Quinta noche de novena bajo el mar: hoy el encebollado lleva alguitas y mucho limón."
+    ],
+    "astronauta": [
+      "Día 5 de la novena en órbita: cinco estrellas brillan en fila, justo a mitad de camino."
+    ],
+    "colombiana": [
+      "¡Qué más, parce! Domingo de quinta noche de novena, con desayuno en familia y descansito."
+    ]
+  }
+}
