@@ -1,0 +1,58 @@
+{
+  "fecha": "2026-12-23",
+  "titulo": "Miércoles de la octava velita y las hojuelas",
+  "frases": [
+    "¡Buen miércoles! Hoy es la octava noche de novena: ocho de nueve, ya se siente la Navidad cerquita.",
+    "Dato del día: faltan 2 días para Navidad. Dos días, como dos hojuelas crujientes en el plato.",
+    "Miércoles de cuenta regresiva: si quieres dejar algo listo para el viernes, hoy todavía hay tiempo con calma.",
+    "Reto de hoy: busca una canción navideña nueva para ti y anota el nombre, para escucharla en Nochebuena.",
+    "Puerro dice que la octava noche de novena pide hojuelas, doraditas y con azúcar glas por encima.",
+    "Tip: las hojuelas quedan más crujientes si se fríen en aceite bien caliente y se escurren sobre papel.",
+    "Pregunta del día: ¿las hojuelas te gustan con azúcar, con miel o así solitas?",
+    "Chiste del día: ¿por qué la hojuela no se perdía en la novena? Porque siempre seguía el camino del azúcar.",
+    "Si hoy armas el pesebre, deja un rinconcito bonito aunque sea con lo que tengas en casa.",
+    "Mi pasito de baile de hoy: ocho pasitos cortitos, giro de hojuela y reverencia de miércoles.",
+    "Si la semana ya pesa, toma agua, estira los hombros y sigue de a poquito. No hace falta correr.",
+    "Idea bonita: escribe un mensajito corto a alguien querido, aunque sea un «que te vaya bonito hoy».",
+    "Cierre del día: octava velita encendida, pesebre armándose y miércoles con sabor a hojuela. ¡Que te vaya lindo!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Miércoles en 8 bits: nivel 8 de 9 de la novena. Ítem: plato de hojuelas pixeladas con azúcar."
+    ],
+    "chibi": [
+      "¡Octava noche de novena! Probé una hojuela y me quedó azúcar glas en los cachetes."
+    ],
+    "samurai": [
+      "La octava vela sigue el camino. Faltan dos noches, y el miércoles se camina sin prisa."
+    ],
+    "cyberpunk": [
+      "Novena.exe, día 8 de 9: hojuelas crujientes cargadas y miércoles casi en la recta final, chummer."
+    ],
+    "bruja": [
+      "Poción del miércoles: hojuelas, azúcar glas, ocho velitas y un hechizo para llegar suave a Navidad."
+    ],
+    "sakura": [
+      "La octava velita cae suave sobre el pesebre, como azúcar glas sobre una hojuela."
+    ],
+    "carreras": [
+      "¡Octava vuelta de la novena! Miércoles en la recta final, con hojuelas en los pits."
+    ],
+    "sirena": [
+      "Octava noche de novena bajo el mar: hoy las hojuelas crujen como conchitas con azúcar."
+    ],
+    "astronauta": [
+      "Día 8 de la novena en órbita: la estrella del pesebre brilla grande y faltan dos días para Navidad."
+    ],
+    "colombiana": [
+      "¡Qué más, parce! Miércoles de octava noche de novena, con hojuelitas y el pesebre casi listo."
+    ]
+  },
+  "fondos": [
+    {
+      "id": "miercoles-octava-velita-pesebre",
+      "nombre": "Pesebre y hojuelas bajo la estrella",
+      "archivo": "dias/2026-12-23/miercoles-octava-velita-pesebre.png"
+    }
+  ]
+}
