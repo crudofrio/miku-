@@ -1,0 +1,58 @@
+{
+  "fecha": "2026-12-25",
+  "titulo": "Viernes de Navidad y regalos bajo el arbolito",
+  "frases": [
+    "¡Buen viernes y feliz Navidad! Hoy es 25 de diciembre: se acabó la cuenta regresiva y llegó el día.",
+    "Dato del día: la novena terminó anoche, en Nochebuena. Hoy toca disfrutar la mañana de Navidad con calma.",
+    "Viernes de regalos: si hay paquetes bajo el arbolito, ábrelos sin prisa y guarda el papel bonito si te gusta.",
+    "Reto de hoy: desea feliz Navidad a alguien, en persona o con un mensajito corto.",
+    "Puerro dice que la mañana de Navidad pide chocolate caliente y lo que haya quedado rico de anoche.",
+    "Tip: si recalientas comida de Nochebuena, hazlo bien hasta que esté caliente por dentro, y sírvela con cuidado.",
+    "Pregunta del día: ¿qué es lo que más te gusta de la mañana de Navidad?",
+    "Chiste del día: ¿por qué el arbolito amaneció tan contento? Porque por fin era Navidad y tenía regalos a sus pies.",
+    "Si hoy hay sobremesa, quédate un ratito más en la mesa. Las conversaciones largas también son regalo.",
+    "Mi pasito de baile de hoy: pasitos de villancico, giro bajo el arbolito y reverencia de Navidad.",
+    "Si anoche te acostaste tarde, hoy puedes dormir un poquito más. La Navidad no se va por una siesta.",
+    "Idea bonita: agradece en voz alta algo bueno de este año, aunque sea pequeño.",
+    "Cierre del día: arbolito encendido, regalos abiertos y viernes de Navidad. ¡Feliz Navidad, que te vaya lindo!"
+  ],
+  "por_variante": {
+    "pixel": [
+      "Viernes en 8 bits: nivel final de diciembre desbloqueado. Ítem: regalo de Navidad bajo el arbolito."
+    ],
+    "chibi": [
+      "¡Feliz Navidad! Me levanté tempranito a ver los regalos y todavía tengo sueño en los cachetes."
+    ],
+    "samurai": [
+      "Hoy el camino llega a la Navidad. Un viernes para agradecer, descansar y compartir con serenidad."
+    ],
+    "cyberpunk": [
+      "Navidad.exe cargada: viernes 25, luces del arbolito al máximo y regalos en el inventario, chummer."
+    ],
+    "bruja": [
+      "Poción de Navidad: chocolate caliente, un regalito, canela y un hechizo para un viernes bonito."
+    ],
+    "sakura": [
+      "La mañana de Navidad cae suave, como un pétalo sobre el lazo de un regalo."
+    ],
+    "carreras": [
+      "¡Bandera a cuadros de diciembre! Viernes de Navidad, vuelta de honor y regalos en los pits."
+    ],
+    "sirena": [
+      "Feliz Navidad bajo el mar: hoy las luces del arbolito brillan entre las olas de la mañana."
+    ],
+    "astronauta": [
+      "Navidad en órbita: viernes 25 desde las estrellas, con el arbolito brillando allá abajo."
+    ],
+    "colombiana": [
+      "¡Qué más, parce! Feliz Navidad, viernes de regalos bajo el arbolito y el corazón contento."
+    ]
+  },
+  "fondos": [
+    {
+      "id": "viernes-navidad-manana",
+      "nombre": "Mañana de Navidad junto al arbolito",
+      "archivo": "dias/2026-12-25/viernes-navidad-manana.png"
+    }
+  ]
+}
